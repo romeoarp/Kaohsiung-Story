@@ -1,0 +1,17 @@
+{
+  "name": "高雄物語 Kaohsiung Story",
+  "short_name": "高雄物語",
+  "description": "Game belajar bahasa Mandarin Taiwan (TOCFL B1) di kota Kaohsiung.",
+  "lang": "zh-TW",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#14213d",
+  "theme_color": "#14213d",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
